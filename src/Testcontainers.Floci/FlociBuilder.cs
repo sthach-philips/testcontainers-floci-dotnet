@@ -109,6 +109,13 @@ public sealed class FlociBuilder : ContainerBuilder<FlociBuilder, FlociContainer
     public FlociBuilder WithAcm(AcmConfig config) => WithServiceConfig(config);
 
     /// <summary>
+    /// Configures Floci's Amazon MQ (RabbitMQ) emulation.
+    /// </summary>
+    /// <param name="config">The Amazon MQ configuration.</param>
+    /// <returns>A configured instance of <see cref="FlociBuilder" />.</returns>
+    public FlociBuilder WithAmazonMq(AmazonMqConfig config) => WithServiceConfig(config);
+
+    /// <summary>
     /// Configures Floci's API Gateway (v1) emulation.
     /// </summary>
     /// <param name="config">The API Gateway configuration.</param>
